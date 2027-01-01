@@ -39,9 +39,11 @@ cover: "../../../assets/projects/graphcrete.jpg"
 
 紋理設計是以幾何邏輯與視覺層次為核心原則，透過 Truchet Pattern 的圖樣語彙，再以 Multi-scale Truchet Pattern 的多尺度概念進行延展。此設計方式不僅使紋理在局部具備細節變化，同時在整體上呈現秩序與隨機之間的張力。
 
-<div class="image-grid image-grid-3">
-  <img src="https://ik.imagekit.io/cheng3n/Graphcrete/MultiScaleTruchetPattern_02.jpg?updatedAt=1770897643741" alt="Multi-scale Truchet Pattern rule" />
-  <img src="https://ik.imagekit.io/cheng3n/Graphcrete/MultiScaleTruchetPattern_01.jpg?updatedAt=1770897644550" alt="Multi-scale Truchet Pattern" />
+<div class="image-grid image-grid-2">
+  <div class="image-grid">
+    <img src="https://ik.imagekit.io/cheng3n/Graphcrete/MultiScaleTruchetPattern_02.jpg?updatedAt=1770897643741" alt="Multi-scale Truchet Pattern rule" />
+    <img src="https://ik.imagekit.io/cheng3n/Graphcrete/MultiScaleTruchetPattern_01.jpg?updatedAt=1770897644550" alt="Multi-scale Truchet Pattern" />
+  </div>
   <img src="https://ik.imagekit.io/cheng3n/Graphcrete/MappingPattern.jpeg?updatedAt=1770897649109" alt="Mapping Pattern" />
 </div>
 
