@@ -17,29 +17,33 @@ export interface FeaturedProject {
   resources: ProjectResource[];
 }
 
-const robosimResources: ProjectResource[] = [
+const torquetumResources: ProjectResource[] = [
   {
     id: "developer-guide",
     title: "Developer Guide",
-    url: "https://avery320.github.io/robot-demo/document/",
-    updatedAt: projectUpdates.robosim,
+    url: "https://avery320.github.io/torquetum-demo/guide/",
+    updatedAt: projectUpdates.torquetum,
   },
   {
     id: "web-demo",
     title: "Web Demo",
-    url: "https://avery320.github.io/robot-demo/javascript/example/bundle/main.html",
-    updatedAt: projectUpdates.robosim,
+    url: "https://avery320.github.io/torquetum-demo/",
+    updatedAt: projectUpdates.torquetum,
+  },
+];
+
+const semaphoreResources: ProjectResource[] = [
+  {
+    id: "developer-guide",
+    title: "Developer Guide",
+    url: "https://avery320.github.io/torquetum-demo/guide/integrations/semaphore/components/",
+    updatedAt: projectUpdates.torquetum,
   },
 ];
 
 export const portfolioPageResources: Record<string, ProjectResource[]> = {
-  "robotics/robosim": robosimResources,
-  "robotics/gh-ros2": [
-    {
-      id: "developer-guide",
-      title: "Developer Guide",
-    },
-  ],
+  "robotics/torquetum": torquetumResources,
+  "robotics/semaphore": semaphoreResources,
   "robotics/robosight": [
     {
       id: "robosight",
@@ -83,25 +87,20 @@ export const getPortfolioPageResources = (detailPath: string) => portfolioPageRe
 
 export const featuredProjects: FeaturedProject[] = [
   {
-    id: "robosim",
-    title: "RoboSim",
+    id: "torquetum",
+    title: "Torquetum",
     description: "Human-Computer Interface | ROS | Robotics | Grasshopper",
-    detailPath: "projects/robosim",
+    detailPath: "projects/torquetum",
     image: "images/robotics/robosim/cover.png",
-    resources: robosimResources,
+    resources: torquetumResources,
   },
   {
-    id: "gh-ros2",
-    title: "gh-ros2",
+    id: "semaphore",
+    title: "Semaphore",
     description: "Grasshopper Plugin | ROS",
-    detailPath: "projects/gh-ros2",
+    detailPath: "projects/semaphore",
     image: "images/robotics/gh-ros2/cover.jpg",
-    resources: [
-      {
-        id: "developer-guide",
-        title: "Developer Guide",
-      },
-    ],
+    resources: semaphoreResources,
   },
   {
     id: "c-bim-demo",

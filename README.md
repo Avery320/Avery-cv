@@ -135,14 +135,14 @@ Home page featured projects and portfolio page resources are defined in `src/dat
 
 ```ts
 {
-  id: "robosim",
-  detailPath: "projects/robosim",
+  id: "torquetum",
+  detailPath: "projects/torquetum",
   resources: [
     {
       id: "developer-guide",
       title: "Developer Guide",
-      url: "https://example.com/document/",
-      updatedAt: projectUpdates.robosim,
+      url: "https://avery320.github.io/torquetum-demo/guide/",
+      updatedAt: projectUpdates.torquetum,
     },
   ],
 }

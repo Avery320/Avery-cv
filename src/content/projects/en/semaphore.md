@@ -1,10 +1,10 @@
 ---
-title: "gh-ros2"
+title: "Semaphore"
 description: "Grasshopper Plugin | ROS"
 order: 91
 hidden: true
 ---
 
-# gh-ros2
+# Semaphore
 
-Project information is being prepared.
+English version is in progress.

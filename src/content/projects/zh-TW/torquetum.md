@@ -1,10 +1,10 @@
 ---
-title: "RoboSim"
+title: "Torquetum"
 description: "Human-Computer Interface | ROS | Robotics | Grasshopper"
 order: 90
 hidden: true
 ---
 
-# RoboSim
+# Torquetum
 
 Project information is being prepared.

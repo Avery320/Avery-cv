@@ -25,5 +25,5 @@ RoboSight 是一個透過 iOS 設備作為機器人外部感測裝置的專案�
   <img src="/Avery-cv/images/robotics/robosight/robot.png" alt="RoboSight robot interface" />
 </div>
 
-### ROS integration on [RoboSim](https://github.com/Avery320/robot-demo)
+### ROS integration on [Torquetum (formerly RoboSim)](/Avery-cv/robotics/torquetum/)
 ![](/Avery-cv/images/robotics/robosight/ros-integration.png)

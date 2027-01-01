@@ -1,17 +1,19 @@
 ---
-title: "gh-ros2"
+title: "Semaphore"
 description: "Grasshopper Plugin | ROS"
 order: 2
 cover: "images/robotics/gh-ros2/cover.jpg"
 ---
 
-# gh-ros2
+# Semaphore
+
+[Developer Guide](https://avery320.github.io/torquetum-demo/guide/integrations/semaphore/components/)
 
 ## Introduction
-gh_ros2 是 Rhino 8 / Grasshopper 的 C# plugin，用於串聯 Grasshopper 與 ROS 2。
+Semaphore（原 gh-ros2）是 Rhino 8 / Grasshopper 的 C# plugin，用於串聯 Grasshopper 與 ROS 2。
 
 
-### Components
+### Components (gh-ros2)
 
 | Component | 功能 |
 | --- | --- |

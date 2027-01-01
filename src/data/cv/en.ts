@@ -105,10 +105,10 @@ export const enCv: CvContent = {
       items: [
         {
           date: "2025.07 - Present",
-          title: "RoboSim",
+          title: "Torquetum",
           titleSuffix: ": Human-Robot Collaboration Interface",
           description: "Developed a human-machine control interface integrating robots, geometric design software, and sensor data.",
-          href: "robotics/robosim",
+          href: "robotics/torquetum",
         },
         {
           date: "2025.05 - 2025.11",
@@ -124,10 +124,10 @@ export const enCv: CvContent = {
         },
         {
           date: "2026.06 - Present",
-          title: "gh-ros2",
+          title: "Semaphore",
           titleSuffix: ": Grasshopper-ROS2 Communication Toolkit",
           description: "Developed a data communication framework between Grasshopper and robotic systems.",
-          href: "robotics/gh-ros2",
+          href: "robotics/semaphore",
         },
         {
           date: "2026.05 - Present",

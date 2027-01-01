@@ -1,10 +1,12 @@
 ---
-title: "gh-ros2"
+title: "Semaphore"
 description: "Grasshopper Plugin | ROS"
 order: 2
 cover: "images/robotics/gh-ros2/cover.jpg"
 ---
 
-# gh-ros2
+# Semaphore
+
+[Developer Guide](https://avery320.github.io/torquetum-demo/guide/integrations/semaphore/components/)
 
 English version is in progress.

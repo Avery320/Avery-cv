@@ -105,10 +105,10 @@ export const zhTwCv: CvContent = {
       items: [
         {
           date: "2025.07 - 至今",
-          title: "RoboSim",
+          title: "Torquetum",
           titleSuffix: ": 機器人協作介面",
           description: "整合機器人、幾何軟體、感測設備資訊的人機控制介面。",
-          href: "robotics/robosim",
+          href: "robotics/torquetum",
         },
         {
           date: "2025.05 - 2025.11",
@@ -124,10 +124,10 @@ export const zhTwCv: CvContent = {
         },
         {
           date: "2026.06 - 至今",
-          title: "gh-ros2",
+          title: "Semaphore",
           titleSuffix: ": Grasshopper 機器人系統連線工具",
           description: "Grasshopper 與機器人系統間的資料通訊機制。",
-          href: "robotics/gh-ros2",
+          href: "robotics/semaphore",
         },
         {
           date: "2026.05 - 至今",

@@ -1,10 +1,10 @@
 ---
-title: "RoboSim"
+title: "Torquetum"
 description: "Human-Computer Interface | ROS | Robotics | Grasshopper"
-order: 1
-cover: "images/robotics/robosim/cover.png"
+order: 90
+hidden: true
 ---
 
-# RoboSim
+# Torquetum
 
 English version is in progress.

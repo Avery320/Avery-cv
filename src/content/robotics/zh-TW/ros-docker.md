@@ -9,7 +9,7 @@ hidden: true
 [GitHub](https://github.com/Avery320/ros2-docker)
 
 ## Introduction
-ROS Docker 為提供建築產業開發者連線 [RoboSim](../robosim/) 的基礎開發環境（也可使用其他 ROS 2），專為機器人開發者設計。
+ROS Docker 為提供建築產業開發者連線 [Torquetum](/Avery-cv/robotics/torquetum/) 的基礎開發環境（也可使用其他 ROS 2），專為機器人開發者設計。
 
 <div class="image-grid image-grid-2">
   <img src="/Avery-cv/images/robotics/ros-docker/rviz.png" alt="ROS Docker RViz environment" />

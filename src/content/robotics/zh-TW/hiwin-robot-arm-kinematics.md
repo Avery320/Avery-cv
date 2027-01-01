@@ -14,7 +14,7 @@ Hiwin_rak 這是一個基於 ROS 開發的 Hiwin 機械手臂控制專案，採�
 
 本專案用於控制 HIWIN 機械手臂夾取鋼筋，放置於混凝土模具中為目標，因此該控制方法自定義 ROS Message 與使用 JSONL 的檔案格式，與設計常使用的 Rhino/Grasshopper 軟體整合，其目的為使用 Rhino/Grasshopper 進行機械手臂的工作路徑規劃，並交由 ROS 計算機器人的運動軌跡控制機器人。
 
-本專案與 [RoboSim](../robosim/) 進行整合，將該方法以 Docker 的方式打包運行，使用 RoboSim 完整的控制介面進行操作。
+本專案與 [Torquetum](/Avery-cv/robotics/torquetum/) 的前身 RoboSim 進行整合，將該方法以 Docker 的方式打包運行，使用 RoboSim 的控制介面進行操作。
 
 ## 資料結構定義
 本專案定義 MotionCommand 與 MotionSequence 兩種 ROS Message，用於序列化控制指令並以 JSONL 格式儲存與讀取。MotionCommand 提供五種基礎指令格式： **Axis**, **moveJ**, **moveL**, **digital output**, **WAIT** ；MotionSequence 則封裝多筆 MotionCommand 形成可執行的指令序列。內容如下：
