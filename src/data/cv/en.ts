@@ -9,7 +9,7 @@ export const enCv: CvContent = {
       date: "2026.09 - Present",
       title: "TSMC",
       href: "https://www.tsmc.com/english",
-      description: [{ text: "Architectural Engineer", level: "heading" }],
+      description: [{ text: "Engineer", level: "heading" }],
     },
     {
       date: "2026.08 - 2026.09",

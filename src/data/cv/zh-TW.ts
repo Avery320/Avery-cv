@@ -9,7 +9,7 @@ export const zhTwCv: CvContent = {
       date: "2026.09 - 至今",
       title: "台積電",
       href: "https://www.tsmc.com/chinese",
-      description: [{ text: "建築工程師", level: "heading" }],
+      description: [{ text: "工程師", level: "heading" }],
     },
     {
       date: "2026.08 - 2026.09",
