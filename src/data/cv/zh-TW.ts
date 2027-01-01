@@ -134,7 +134,6 @@ export const zhTwCv: CvContent = {
           title: "RoboSight",
           titleSuffix: ": iOS 機器人遠端監控與控制 App",
           description: "以跨設備與地點的網路連線與資料交換技術，串聯普及化的 iOS 手機設備，用於遠端控制、監控機器人。",
-          href: "robotics/robosight",
         },
         {
           date: "2025.07 - 2025.11",

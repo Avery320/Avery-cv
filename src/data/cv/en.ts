@@ -134,7 +134,6 @@ export const enCv: CvContent = {
           title: "RoboSight",
           titleSuffix: ": iOS Remote Robot Monitoring and Control App",
           description: "Leveraged cross-device networking and data exchange technologies to connect widely available iOS devices for remote robot monitoring and control.",
-          href: "robotics/robosight",
         },
         {
           date: "2025.07 - 2025.11",
