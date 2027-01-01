@@ -44,14 +44,6 @@ const semaphoreResources: ProjectResource[] = [
 export const portfolioPageResources: Record<string, ProjectResource[]> = {
   "robotics/torquetum": torquetumResources,
   "robotics/semaphore": semaphoreResources,
-  "robotics/robosight": [
-    {
-      id: "robosight",
-      title: "RoboSight",
-      url: "https://github.com/Avery320/RoboSight",
-      updatedAt: projectUpdates.robosight,
-    },
-  ],
   "fabrication/robotic-nonplanar-printing": [
     {
       id: "fdm-branch-slicer",
