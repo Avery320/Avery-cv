@@ -29,7 +29,7 @@ Bilingual personal CV and portfolio website featuring architecture, robotics, fa
 │   │   └── robotics/
 │   ├── favicon.svg
 │   ├── post_img.webp
-│   ├── profile.png
+│   ├── profile.jpg
 │   ├── profile_02.JPG
 │   ├── robots.txt
 │   └── social_img.webp
